@@ -1,0 +1,22 @@
+<Esotericas><List>
+
+	<Esoterica Name="TaiXuanJiLeSeachSoul">
+		<DisplayName>正道搜魂术</DisplayName>
+		<Icon>res/Sprs/ui/icon_souhun01</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>8</Difficulty>
+		<!--<Desc>以秘法搜索濒死之人的魂魄，试图获得一些有价值消息。</Desc>-->
+		<OtherWorld>1</OtherWorld>
+		<GLevel>Qi</GLevel>
+		<Element>None</Element>
+		<EffectDesc>[size=10][color=#D06508]习得神通：正道搜魂术\n对弥留中的角色使用，能够使小人心情愉悦中前往西方极乐世界，不会增加邪道值，超渡一次获得1000点功德（天谴-1000），做为感谢有一定的概率送给施法者他的功法秘籍或者其他知识。在凶煞之地施展会提高获取信息的概率。[/color][/size]</EffectDesc>
+		<Magics>
+			<li>TaiXuanJiLeSeachSoul</li>
+		</Magics>
+		<ProduceMode>
+			<InitialUnlock>1</InitialUnlock>
+			<DanFormula></DanFormula>
+		</ProduceMode>
+	</Esoterica>
+	
+</List></Esotericas>
